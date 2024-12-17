@@ -1,9 +1,11 @@
 **Purpose:**
+
 This section details the structure and components of the TuneTailor app, including the frontend and backend systems. It explains how the frontend interacts with the backend and third-party services (e.g., Spotify API and Firebase) to deliver personalized playlists seamlessly.
 
 ***
 
-Architecture:
+**Architecture:**
+
 * User Interface (UI): Frontend built using Flutter and FlutterFlow, allowing cross-platform compatibility.
 * Firebase Authentication: Manages user authentication with Spotify login.
 * Spotify API: Handles user authorization, playlist creation, and data retrieval.
@@ -12,7 +14,7 @@ Architecture:
 
 ***
 
-Frontend Architecture:
+**Frontend Architecture:**
 
 The frontend of TuneTailor is developed using Flutter and FlutterFlow, adhering to a modular and clean architecture:
 1. Main Components:
@@ -37,7 +39,7 @@ The frontend of TuneTailor is developed using Flutter and FlutterFlow, adhering 
 
 ***
 
-Backend Architecture:
+**Backend Architecture:**
 
 The backend of TuneTailor relies on Firebase and Spotify API to provide secure and seamless integration:
 1. Firebase Backend Services:

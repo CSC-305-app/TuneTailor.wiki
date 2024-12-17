@@ -39,8 +39,8 @@ API Endpoints
 
 1. Send Welcome Email
 
-Endpoint: https://sendemailtouser-ww3afd5vfq-uc.a.run.app
-Method: POST
+* Endpoint: https://sendemailtouser-ww3afd5vfq-uc.a.run.app
+* Method: POST
 Request Body:
 ```
 {
@@ -61,11 +61,11 @@ Response:
 
 2. Retrieve Spotify Access Token
 
-Endpoint: https://accounts.spotify.com/api/token
-Method: POST
-Request Headers:
-Content-Type: application/x-www-form-urlencoded  
-Authorization: Basic <Base64(client_id:client_secret)>
+* Endpoint: https://accounts.spotify.com/api/token
+* Method: POST
+* Request Headers:
+* Content-Type: application/x-www-form-urlencoded  
+* Authorization: Basic <Base64(client_id:client_secret)>
 Request Body:
 ```
 {

@@ -41,7 +41,7 @@ API Endpoints
 
 * Endpoint: https://sendemailtouser-ww3afd5vfq-uc.a.run.app
 * Method: POST
-Request Body:
+* Request Body:
 ```
 {
   "to": "user@example.com",
@@ -66,7 +66,7 @@ Response:
 * Request Headers:
 * Content-Type: application/x-www-form-urlencoded  
 * Authorization: Basic <Base64(client_id:client_secret)>
-Request Body:
+* Request Body:
 ```
 {
   "grant_type": "authorization_code",
@@ -87,3 +87,11 @@ Response:
 
 ***
 
+3. Spotify Search Endpoint
+
+* Endpoint: https://api.spotify.com/v1/search
+* Method: GET
+* Request Parameters:
+q=<search_query>
+type=<artist|track|album>
+limit=<number>

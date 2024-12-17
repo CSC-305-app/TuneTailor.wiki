@@ -27,9 +27,9 @@ The frontend of TuneTailor is developed using Flutter and FlutterFlow, adhering 
 > * Managed locally for lightweight interactions using Flutter’s built-in setState.
 2. Libraries and Tools Used:
 * Flutter SDK: For building the app UI and managing user interactions.
-> * FlutterFlow: For rapid UI prototyping and Firebase integration.
-> > * http package: For handling API calls to Spotify.
-> > > * Firebase packages: For Firebase Authentication and Firestore database operations.
+* FlutterFlow: For rapid UI prototyping and Firebase integration.
+* http package: For handling API calls to Spotify.
+* Firebase packages: For Firebase Authentication and Firestore database operations.
 3. User Interaction Flow:
 * User opens the app and logs in via Spotify.
 * Preferences are entered, and the app sends data to Firestore.

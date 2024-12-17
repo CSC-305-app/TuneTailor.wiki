@@ -245,9 +245,3 @@ Below is the standard JSON representation of the TuneTailor Firestore schema:
 **Summary**
 
 This Firestore schema ensures TuneTailor can efficiently store, retrieve, and manage user data, preferences, playlists, and survey feedback. Relationships between collections, such as linking playlists to user profiles, allow seamless data querying for core app functionalities like personalization and Spotify integration.
-
-***
-
-**Summary**
-
-This Firestore schema ensures TuneTailor can efficiently store, retrieve, and manage user data, preferences, playlists, and survey feedback. Relationships between collections, such as linking playlists to user profiles, allow seamless data querying for core app functionalities like personalization and Spotify integration.

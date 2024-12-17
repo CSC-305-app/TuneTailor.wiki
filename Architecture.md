@@ -62,3 +62,14 @@ The backend of TuneTailor relies on Firebase and Spotify API to provide secure a
 > > * /me (to retrieve user profile data).
 > > * /playlists (to create and manage playlists).
 > > * /search (to find songs based on user preferences).
+
+***
+
+**Summary of Key Interactions:**
+
+1. The frontend captures user inputs and sends them to the Firestore database.
+2. Firebase Authentication securely handles user login via Spotify.
+3. Spotify API processes playlist generation and syncs the result with the user’s Spotify account.
+4. Data flows back to the frontend, displaying the generated playlist to the user.
+
+By combining Flutter for the frontend, Firebase for backend services, and the Spotify API for music integration, TuneTailor delivers a smooth and responsive playlist generation experience for Spotify users.

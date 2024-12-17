@@ -192,7 +192,7 @@ Additionally, the users collection can contain a sub-collection called preferenc
 JSON Schema
 
 Below is the standard JSON representation of the TuneTailor Firestore schema:
-``
+```
 {
   "Surveyresponse": {
     "DocumentID": {
@@ -239,7 +239,7 @@ Below is the standard JSON representation of the TuneTailor Firestore schema:
     }
   }
 }
-``
+```
 ***
 
 **Summary**

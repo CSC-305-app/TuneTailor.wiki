@@ -4,7 +4,7 @@ The UX flow details the navigation, interactions, and transitions across the Tun
 
 ***
 
-Wireframes
+**Wireframes**
 
 Below are the wireframes representing each screen in the TuneTailor app. Each wireframe is annotated to indicate user actions, button placements, and navigational flows.
 

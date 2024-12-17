@@ -34,3 +34,29 @@ The frontend of TuneTailor is developed using Flutter and FlutterFlow, adhering 
 * User opens the app and logs in via Spotify.
 * Preferences are entered, and the app sends data to Firestore.
 * Spotify API generates and syncs playlists, which are displayed to the user.
+
+***
+
+Backend Architecture:
+
+The backend of TuneTailor relies on Firebase and Spotify API to provide secure and seamless integration:
+1. Firebase Backend Services:
+* Authentication:
+> * Firebase Authentication is used to handle Spotify login via OAuth.
+> * Ensures secure user authentication and session management.
+* Firestore Database:
+> * User preferences (e.g., genres, moods) are stored in Firestore collections.
+> * Playlist metadata (e.g., playlist name, song IDs) is saved for retrieval.
+2. Spotify API Integration:
+* OAuth 2.0 Authentication:
+> * The app connects to Spotify using Spotify’s OAuth 2.0 to gain access to the user’s account.
+* Playlist Management:
+> * Spotify API endpoints are used to create new playlists and populate them based on user preferences.
+> * Data such as track names, artists, and playlist IDs are managed dynamically.
+3. Third-Party Services:
+* Spotify Web API:
+> * Communicates with Spotify’s servers for playlist creation and data retrieval.
+> * Key endpoints used include:
+> > * /me (to retrieve user profile data).
+> > * /playlists (to create and manage playlists).
+> > * /search (to find songs based on user preferences).

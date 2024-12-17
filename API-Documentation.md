@@ -4,7 +4,7 @@ The API documentation provides details of all Web APIs and cloud functions used 
 
 ***
 
-API Endpoints
+**API Endpoints**
 
 1. https://sendemailtouser-ww3afd5vfq-uc.a.run.app
 * Purpose: Sends a welcome email to new users via a custom cloud function.
@@ -129,3 +129,70 @@ Response:
 
 ***
 
+4. Get User’s Spotify Profile
+
+* Endpoint: https://api.spotify.com/v1/me
+* Method: GET
+* Headers:
+```
+Authorization: Bearer <access_token>
+```
+Response:
+```
+{
+  "id": "spotify_user_id",
+  "display_name": "John Doe",
+  "email": "johndoe@example.com",
+  "product": "premium"
+}
+```
+
+***
+
+5. Refresh Spotify Token
+
+* Endpoint: https://refreshspotifytoken-ww3afd5vfq-uc.a.run.app
+* Method: POST
+* Request Body:
+```
+{
+  "refresh_token": "AQD98765zyx"
+}
+```
+Response:
+```
+{
+  "access_token": "BQD12345newtoken",
+  "expires_in": 3600
+}
+```
+
+***
+
+**Authentication**
+
+Spotify integration uses OAuth2 Authorization Code Flow. The process involves the following steps:
+1. Authorize Endpoint:
+Users are redirected to:
+```
+https://accounts.spotify.com/authorize
+?client_id=<client_id>
+&response_type=code
+&redirect_uri=<redirect_uri>
+```
+2. Access Token:
+After user consent, an authorization code is exchanged for an access token via the token endpoint.
+3. Refresh Token:
+When the access token expires, it can be refreshed using the custom cloud function (https://refreshspotifytoken-ww3afd5vfq-uc.a.run.app) or Spotify’s /api/token endpoint.
+4. Headers:
+All Spotify API calls require:
+```
+Authorization: Bearer <access_token>
+```
+For custom cloud functions, no additional API keys are required as they are protected within the deployed environment.
+
+***
+
+**Summary**
+
+The APIs listed provide essential functionality to the TuneTailor app, including email automation, Spotify authentication, user data retrieval, playlist management, and track processing. Each endpoint is tailored to enable seamless communication with external services like Spotify while integrating custom backend logic through Google Cloud Functions.

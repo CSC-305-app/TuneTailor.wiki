@@ -64,8 +64,10 @@ Response:
 * Endpoint: https://accounts.spotify.com/api/token
 * Method: POST
 * Request Headers:
-* Content-Type: application/x-www-form-urlencoded  
-* Authorization: Basic <Base64(client_id:client_secret)>
+```
+Content-Type: application/x-www-form-urlencoded  
+Authorization: Basic <Base64(client_id:client_secret)>
+```
 * Request Body:
 ```
 {
@@ -92,6 +94,38 @@ Response:
 * Endpoint: https://api.spotify.com/v1/search
 * Method: GET
 * Request Parameters:
+```
 q=<search_query>
 type=<artist|track|album>
 limit=<number>
+```
+Headers:
+```
+Authorization: Bearer <access_token>
+```
+Response:
+```
+{
+  "tracks": {
+    "items": [
+      {
+        "id": "123trackID",
+        "name": "Song Title",
+        "artists": [
+          {
+            "id": "artistID",
+            "name": "Artist Name"
+          }
+        ],
+        "album": {
+          "id": "albumID",
+          "name": "Album Title"
+        }
+      }
+    ]
+  }
+}
+```
+
+***
+

@@ -13,6 +13,21 @@ TuneTailor offers an intuitive platform where users can generate playlists tailo
 
 ***
 
+Main Features:
+	1.	Spotify Integration:
+	•	Users can log in with their Spotify account to sync playlists.
+	•	Generated playlists are automatically added to their Spotify library.
+	2.	Personalized Playlist Generation:
+	•	Users provide preferences such as favorite genres, artists, and moods.
+	•	The app generates customized playlists based on the provided inputs.
+	3.	User-Friendly Interface:
+	•	Simple and efficient login process.
+	•	Intuitive navigation for generating and managing playlists.
+	4.	Cross-Platform Compatibility:
+	•	Works seamlessly on mobile devices and as a web app.
+
+***
+
 **Main Features:**
 1. Spotify Integration:
 * Users can log in with their Spotify account to sync playlists.
